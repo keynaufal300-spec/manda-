@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Game Buat Manda 😆</title>
+  <style>
+    body {
+      font-family: "Comic Sans MS", Arial, sans-serif;
+      background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .game {
+      background: white;
+      padding: 25px;
+      border-radius: 20px;
+      width: 340px;
+      text-align: center;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+    }
+    button {
+      padding: 10px 22px;
+      border-radius: 12px;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+      margin: 10px;
+      position: relative;
+    }
+    #yes {
+      background: #ff6f91;
+      color: white;
+    }
+    #no {
+      background: #eee;
+    }
+    .note {
+      font-size: 14px;
+      color: #555;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="game">
+  <h2>Halo Manda 😄</h2>
+  <p id="text">
+    Ini mini game ya 🎮<br>
+    Katanya sih gampang... katanya 😏
